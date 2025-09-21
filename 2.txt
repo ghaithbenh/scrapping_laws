@@ -1,0 +1,239 @@
+=== ROW 1 ===
+Scientific and Technical Information Portal . tn
+
+=== ROW 2 ===
+Search:
+
+=== ROW 3 ===
+any field
+fulltext
+jort number
+jort year
+keyword
+ministry
+text number
+title
+
+=== ROW 4 ===
+Search Tips :: Advanced Search
+
+=== ROW 5 ===
+Search collections:
+
+=== ROW 6 ===
+*** any public collection ***
+*** remove this collection ***
+Tunisian University Open Archi...
+Order
+Articles
+Articles & Preprints
+Announcement
+Books
+Thesis & Reports
+patents
+Brochure
+Circular
+Communique
+Convention
+Decision
+Decree
+Decree-Law
+Government Decree
+Presidential Decree
+Decrees
+Faculty of Medecin of Sfax
+Faculty of Sciences of Sfax
+JORT
+Ebooks
+Law
+constitutional Law
+Orientation Law
+Organic Law
+Laws
+Pending Master
+Master
+MA
+Periodicals
+DOAJ Journal
+Open Access Journal
+Online Scientific Tunisian Jou...
+Tunisian Journals
+Technical and Scientific Infor...
+Preprints
+Report
+Regulation
+Reports
+Thesis
+Pending Thesis
+Periodicals Collective Catalog...
+University of Carthage
+Sfax University
+Ez-zitouna University
+University of Gabes
+Gafsa University
+University of Jendouba
+University of Kairouan
+University of Manouba
+Monastir University
+University of Sousse
+Tunis University
+Tunis El Manar University
+*** add another collection ***
+Tunisian University Open Archi...
+Order
+Articles
+Articles & Preprints
+Announcement
+Books
+Thesis & Reports
+patents
+Brochure
+Circular
+Communique
+Convention
+Decision
+Decree
+Decree-Law
+Government Decree
+Presidential Decree
+Decrees
+Faculty of Medecin of Sfax
+Faculty of Sciences of Sfax
+JORT
+Ebooks
+Law
+constitutional Law
+Orientation Law
+Organic Law
+Laws
+Pending Master
+Master
+MA
+Periodicals
+DOAJ Journal
+Open Access Journal
+Online Scientific Tunisian Jou...
+Tunisian Journals
+Technical and Scientific Infor...
+Preprints
+Report
+Regulation
+Reports
+Thesis
+Pending Thesis
+Periodicals Collective Catalog...
+University of Carthage
+Sfax University
+Ez-zitouna University
+University of Gabes
+Gafsa University
+University of Jendouba
+University of Kairouan
+University of Manouba
+Monastir University
+University of Sousse
+Tunis University
+Tunis El Manar University
+
+=== ROW 7 ===
+Sort by:	Display results:	Output format:
+
+=== ROW 8 ===
+latest first
+author
+report number
+title
+ 
+asc.
+desc.
+ 
+- or rank by -
+word similarity
+times cited
+	
+10 results
+25 results
+50 results
+100 results
+250 results
+500 results
+ 
+single list
+split by collection
+	
+BibTeX
+DataCite
+Dublin Core
+EndNote
+HTML brief
+HTML citesummary
+HTML detailed
+ID
+MARC
+MARCXML
+MODS
+NLM
+photo captions only
+portfolio
+Qualified Dublin Core
+RefWorks
+Untitled
+
+=== ROW 9 ===
+constitutional Law	17 records found  11 - 17  jump to record: 	Search took 0.01 seconds.
+
+=== ROW 10 ===
+11.	Loi constitutionnelle n° 95-90 du 06 Novembre 1995, relative au Conseil Constitutionnel External links: Jort N° 090/1995 - Version Arabe; Jort N° 090/1995 - Version Française
+Detailed record - Similar records
+
+=== ROW 11 ===
+12.	Loi constitutionnelle n° 97-65 du 27 Octobre 1997, modifiant et completant certains articles de la constitution External links: Jort N° 087/1997 - Version Arabe; Jort N° 087/1997 - Version Française
+Detailed record - Similar records
+
+=== ROW 12 ===
+13.	Loi constitutionnelle n° 98-76 du 02 Novembre 1998, portant modification du paragraphe premier de l'article 75 de la constitution External links: Jort N° 089/1998 - Version Arabe; Jort N° 089/1998 - Version Française
+Detailed record - Similar records
+
+=== ROW 13 ===
+14.	Loi constitutionnelle n° 99-52 du 30 Juin 1999, portant dispositions derogatoires au troisieme alinea de l'article 40 de la constitution External links: Jort N° 053/1999 - Version Arabe; Jort N° 053/1999 - Version Française
+Detailed record - Similar records
+
+=== ROW 14 ===
+15.	Loi constitutionnelle n° 2002-51 du 01 Juin 2002, portant modification de certaines dispositions de la constitution External links: Jort N° 045/2002 - Version Arabe; Jort N° 045/2002 - Version Française
+Detailed record - Similar records
+
+=== ROW 15 ===
+16.	Loi constitutionnelle n° 2003-34 du 13 Mai 2003, portant dispositions derogatoires au troisieme alinea de l'article 40 de la constitution External links: Jort N° 038/2003 - Version Arabe; Jort N° 038/2003 - Version Française
+Detailed record - Similar records
+
+=== ROW 16 ===
+17.	Loi constitutionnelle n° 2008-52 du 28 Juillet 2008, modifiant l'article 20 de la constitution et portant dispositions derogatoires au troisieme alinea de l'article 40 de la constitution External links: Jort N° 061/2008 - Version Arabe; Jort N° 061/2008 - Version Française
+Detailed record - Similar records
+
+=== ROW 17 ===
+Interested in being notified about new results for this query?
+
+=== ROW 18 ===
+Set up a personal  email alert or subscribe to the  RSS feed.
+
+=== ROW 19 ===
+Scientific and Technical Information Portal . tn
+Maintained by assistance-pist@cnudst.tn
+	
+Search
+Submit
+My PIST
+Help
+	
+Partners
+FAQ
+Policies
+About
+	Powered by
+	This site is also available in the following languages:
+العربية
+ English
+ Français
+
+=== ROW 20 ===
+Copyright CNUDST- 2014

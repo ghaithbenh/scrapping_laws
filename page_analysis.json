@@ -1,0 +1,3256 @@
+{
+  "title": "Search Results - Scientific and Technical Information Portal . tn",
+  "url": "https://www.pist.tn/search?p=&cc=Loi&f=&sf=&so=d&of=hb&rg=50&as=0&ln=en&p1=&p2=&p3=&f1=&f2=&f3=&m1=&m2=&m3=&op1=&op2=&sc=0&d1y=0&d1m=0&d1d=0&d2y=0&d2m=0&d2d=0&dt=&jrec=1",
+  "bodyText": "Scientific and Technical Information Portal . tn\nSearch\nSubmit\nMy PIST\nHelp\nguest, login \nHome > JORT > Law > Search Results\nLaw\nSearch:\n\t\nany field\nfulltext\njort number\njort year\nkeyword\nministry\ntext number\ntitle\n\t  \nSearch Tips :: Advanced Search\nSearch collections:\n\n*** any public collection ***\n*** remove this collection ***\nTunisian University Open Archi...\nOrder\nArticles\nArticles & Preprints\nAnnouncement\nBooks\nThesis & Reports\npatents\nBrochure\nCircular\nCommunique\nConvention\nDecision\nDecre",
+  "allElements": [
+    {
+      "tag": "title",
+      "class": "",
+      "id": "",
+      "text": "Search Results - Scientific and Technical Information Portal . tn"
+    },
+    {
+      "tag": "a",
+      "class": "",
+      "id": "",
+      "text": "Scientific and Technical Information Portal . tn"
+    },
+    {
+      "tag": "a",
+      "class": "",
+      "id": "",
+      "text": "Search"
+    },
+    {
+      "tag": "a",
+      "class": "",
+      "id": "",
+      "text": "Submit"
+    },
+    {
+      "tag": "a",
+      "class": "",
+      "id": "",
+      "text": "My PIST"
+    },
+    {
+      "tag": "a",
+      "class": "",
+      "id": "",
+      "text": "Your alerts"
+    },
+    {
+      "tag": "a",
+      "class": "",
+      "id": "",
+      "text": "Your baskets"
+    },
+    {
+      "tag": "a",
+      "class": "",
+      "id": "",
+      "text": "Your searches"
+    },
+    {
+      "tag": "a",
+      "class": "",
+      "id": "",
+      "text": "Help"
+    },
+    {
+      "tag": "a",
+      "class": "navtrail",
+      "id": "",
+      "text": "Home"
+    },
+    {
+      "tag": "a",
+      "class": "navtrail",
+      "id": "",
+      "text": "JORT"
+    },
+    {
+      "tag": "a",
+      "class": "navtrail",
+      "id": "",
+      "text": "Law"
+    },
+    {
+      "tag": "h1",
+      "class": "headline",
+      "id": "",
+      "text": "Law"
+    },
+    {
+      "tag": "th",
+      "class": "searchboxheader",
+      "id": "",
+      "text": "Search:"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "any field"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "fulltext"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "jort number"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "jort year"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "keyword"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "ministry"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "text number"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "title"
+    },
+    {
+      "tag": "a",
+      "class": "",
+      "id": "",
+      "text": "Search Tips"
+    },
+    {
+      "tag": "a",
+      "class": "",
+      "id": "",
+      "text": "Advanced Search"
+    },
+    {
+      "tag": "th",
+      "class": "searchboxheader",
+      "id": "",
+      "text": "Search collections:"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "*** any public collection ***"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "*** remove this collection ***"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Tunisian University Open Archi..."
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Order"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Articles"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Articles & Preprints"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Announcement"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Books"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Thesis & Reports"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "patents"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Brochure"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Circular"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Communique"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Convention"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Decision"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Decree"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Decree-Law"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Government Decree"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Presidential Decree"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Decrees"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Faculty of Medecin of Sfax"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Faculty of Sciences of Sfax"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "JORT"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Ebooks"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Law"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "constitutional Law"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Orientation Law"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Organic Law"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Laws"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Pending Master"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Master"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "MA"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Periodicals"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "DOAJ Journal"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Open Access Journal"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Online Scientific Tunisian Jou..."
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Tunisian Journals"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Technical and Scientific Infor..."
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Preprints"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Report"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Regulation"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Reports"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Thesis"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Pending Thesis"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Periodicals Collective Catalog..."
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "University of Carthage"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Sfax University"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Ez-zitouna University"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "University of Gabes"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Gafsa University"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "University of Jendouba"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "University of Kairouan"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "University of Manouba"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Monastir University"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "University of Sousse"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Tunis University"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Tunis El Manar University"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "*** add another collection ***"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Tunisian University Open Archi..."
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Order"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Articles"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Articles & Preprints"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Announcement"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Books"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Thesis & Reports"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "patents"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Brochure"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Circular"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Communique"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Convention"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Decision"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Decree"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Decree-Law"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Government Decree"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Presidential Decree"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Decrees"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Faculty of Medecin of Sfax"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Faculty of Sciences of Sfax"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "JORT"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Ebooks"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Law"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "constitutional Law"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Orientation Law"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Organic Law"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Laws"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Pending Master"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Master"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "MA"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Periodicals"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "DOAJ Journal"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Open Access Journal"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Online Scientific Tunisian Jou..."
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Tunisian Journals"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Technical and Scientific Infor..."
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Preprints"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Report"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Regulation"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Reports"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Thesis"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Pending Thesis"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Periodicals Collective Catalog..."
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "University of Carthage"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Sfax University"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Ez-zitouna University"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "University of Gabes"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Gafsa University"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "University of Jendouba"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "University of Kairouan"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "University of Manouba"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Monastir University"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "University of Sousse"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Tunis University"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Tunis El Manar University"
+    },
+    {
+      "tag": "th",
+      "class": "searchboxheader",
+      "id": "",
+      "text": "Sort by:"
+    },
+    {
+      "tag": "th",
+      "class": "searchboxheader",
+      "id": "",
+      "text": "Display results:"
+    },
+    {
+      "tag": "th",
+      "class": "searchboxheader",
+      "id": "",
+      "text": "Output format:"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "latest first"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "author"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "report number"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "title"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "asc."
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "desc."
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "- or rank by -"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "word similarity"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "times cited"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "10 results"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "25 results"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "50 results"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "100 results"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "250 results"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "500 results"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "single list"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "split by collection"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "BibTeX"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "DataCite"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Dublin Core"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "EndNote"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "HTML brief"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "HTML citesummary"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "HTML detailed"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "ID"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "MARC"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "MARCXML"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "MODS"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "NLM"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "photo captions only"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "portfolio"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Qualified Dublin Core"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "RefWorks"
+    },
+    {
+      "tag": "option",
+      "class": "",
+      "id": "",
+      "text": "Untitled"
+    },
+    {
+      "tag": "a",
+      "class": "",
+      "id": "",
+      "text": "Law"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "9,936"
+    },
+    {
+      "tag": "small",
+      "class": "",
+      "id": "",
+      "text": "Search took 0.01 seconds."
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 14 لسنة 2025 مؤرخ في 28 جويلية 2025 يتعلق بتنقيح بعض أحكام المجلة الجزائية"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 12 لسنة 2025 مؤرخ في 23 جويلية 2025 يتعلّق بالموافقة على اتفاقية القرض المبرمة بتاريخ 20 ن"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "Loi n° 2025-11 du 2 juillet 2025, portant approbation de la convention de prêt conclue le 24 septemb"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "Loi n° 2025-10 du 26 mai 2025, portant approbation de la convention de prêt conclue le 20 février 20"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "Loi n° 2025-9 du 21 mai 2025, portant réglementation des contrats de travail et interdiction de la s"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "Loi n° 2025-7 du 7 mai 2025, portant approbation de l’accord de prêt conclu le 24 janvier 2025 entre"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "Loi n° 2025-5 du 10 avril 2025, relatif à l’application des régimes particuliers relatifs au préside"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "Loi n° 2025-3 du 4 février 2025, portant approbation de l’accord de prêt conclu le 10 septembre 2024"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "Loi n° 2025-2 du 21 janvier 2025, portant approbation de la convention de prêt conclue le 25 juin 20"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 1 لسنة 2025 مؤرخ في 9 جانفي 2025 يتعلق بتنقيح المرسوم عدد 20 لسنة 2022 المؤرخ في 9 أفريل 2"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "Loi n° 2024-53 du 30 décembre 2024, portant approbation de l’accord de financement conclu le 12 juil"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "Loi n° 2024-52 du 30 décembre 2024, portant approbation de l’avenant au contrat de crédit conclu, en"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "Loi n° 2024-51 du 23 décembre 2024, portant approbation du contrat de financement conclu le 13 juin "
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "Loi n° 2024-50 du 23 décembre 2024, portant approbation de l’accord de prêt conclu le 13 juin 2024 e"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "Loi organique n° 2024-49 du 20 décembre 2024 portant approbation de l’adhésion de la République tuni"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External links"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تسوية وضعية الآبار ا"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تسوية وضعية العربات "
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تسوية وضعية الشاحنات"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التخلي عن الخطايا وا"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تسوية الوضعية الجبائ"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تخفيف العبء على المط"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: الإعفاء أو التخفيض ف"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: إجراءات للمصالحة مع "
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تفادي سقوط حق الطعن "
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: مراجعة العقوبات الدي"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: مزيد الإمتثال للواجب"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: دعم الإطلاع المخول ل"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التصدي للسوق الموازي"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التصدي للتهرب الجبائ"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: إجراءات لإدماج الإقت"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تشجيع الباعثين الشبا"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التخلي عن غرامات الت"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: مراجعة الأداء على ال"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: الإحاطة بالإذاعات ال"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تخفيف كلفة إقتناءات "
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: إعفاء المعدات والتجه"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تيسير إجراءات ايداع "
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التخفيض في نسبة الأد"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: وضع بغض المنتجات الم"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: القسم الفرعي الخامس "
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التشجيع على تمويل ال"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: مواصلة دعم الشركات ا"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التشجيع على تمويل عم"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024ى والمتعلق بقانون المالية لسنة 2025: تسوية وضعية المؤسسا"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: إحداث آلية لضمان الت"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تشجيع إحداث المؤسسات"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: إجراءات لدعم تمويل ا"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: مراجعة تصنيف المخالف"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: - الفصل 48 الذي جاء "
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: - الفصل 47 الذي نص أ"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "External link"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Detailed record"
+    },
+    {
+      "tag": "a",
+      "class": "moreinfo",
+      "id": "",
+      "text": "Similar records"
+    },
+    {
+      "tag": "strong",
+      "class": "",
+      "id": "",
+      "text": "9,936"
+    },
+    {
+      "tag": "th",
+      "class": "googleboxheader",
+      "id": "",
+      "text": "Interested in being notified about new results for this query?"
+    },
+    {
+      "tag": "a",
+      "class": "google",
+      "id": "",
+      "text": "email alert"
+    },
+    {
+      "tag": "a",
+      "class": "google",
+      "id": "",
+      "text": "RSS feed"
+    },
+    {
+      "tag": "a",
+      "class": "footer",
+      "id": "",
+      "text": "assistance-pist@cnudst.tn"
+    },
+    {
+      "tag": "a",
+      "class": "footer",
+      "id": "",
+      "text": "Search"
+    },
+    {
+      "tag": "a",
+      "class": "footer",
+      "id": "",
+      "text": "Submit"
+    },
+    {
+      "tag": "a",
+      "class": "footer",
+      "id": "",
+      "text": "My PIST"
+    },
+    {
+      "tag": "a",
+      "class": "footer",
+      "id": "",
+      "text": "Help"
+    },
+    {
+      "tag": "a",
+      "class": "footer",
+      "id": "",
+      "text": "Partners"
+    },
+    {
+      "tag": "a",
+      "class": "footer",
+      "id": "",
+      "text": "FAQ"
+    },
+    {
+      "tag": "a",
+      "class": "footer",
+      "id": "",
+      "text": "Policies"
+    },
+    {
+      "tag": "a",
+      "class": "footer",
+      "id": "",
+      "text": "About"
+    },
+    {
+      "tag": "span",
+      "class": "langinfo",
+      "id": "",
+      "text": "English"
+    },
+    {
+      "tag": "a",
+      "class": "",
+      "id": "",
+      "text": "CNUDST"
+    },
+    {
+      "tag": "script",
+      "class": "",
+      "id": "",
+      "text": "$(function () {\n        $('.btn-lang>button').click(function(){\n            $(this).parent().find('b"
+    }
+  ],
+  "strongElements": [
+    "Law",
+    "9,936",
+    "قانون عدد 14 لسنة 2025 مؤرخ في 28 جويلية 2025 يتعلق بتنقيح بعض أحكام المجلة الجزائية",
+    "External links",
+    "قانون عدد 12 لسنة 2025 مؤرخ في 23 جويلية 2025 يتعلّق بالموافقة على اتفاقية القرض المبرمة بتاريخ 20 نوفمبر 2024 بين الجمهورية التونسية والصندوق الكويتي للتنمية الاقتصادية العربية للمساهمة في تمويل مشروع تجديد وتطوير خطوط السكة الحديدية لنقل الفسفاط",
+    "External links",
+    "Loi n° 2025-11 du 2 juillet 2025, portant approbation de la convention de prêt conclue le 24 septembre 2024 entre la République tunisienne et l’Agence française de développement pour la contribution au financement du projet de la modernisation de l'Office national de la protection civile",
+    "External links",
+    "Loi n° 2025-10 du 26 mai 2025, portant approbation de la convention de prêt conclue le 20 février 2025 entre la République tunisienne et le Fonds arabe pour le développement économique et social pour la contribution au financement du projet d'élargissement et de réhabilitation de la route nationale n° 20 au gouvernorat de Kébili",
+    "External links",
+    "Loi n° 2025-9 du 21 mai 2025, portant réglementation des contrats de travail et interdiction de la sous-traitance de main-d'œuvre",
+    "External links",
+    "Loi n° 2025-7 du 7 mai 2025, portant approbation de l’accord de prêt conclu le 24 janvier 2025 entre la République tunisienne et la Banque africaine de développement pour la contribution au financement du projet de modernisation des infrastructures routières – phase III",
+    "External links",
+    "Loi n° 2025-5 du 10 avril 2025, relatif à l’application des régimes particuliers relatifs au président et aux membres de l'Assemblée des représentants du peuple au président et aux membres du Conseil national des régions et des districts",
+    "External links",
+    "Loi n° 2025-3 du 4 février 2025, portant approbation de l’accord de prêt conclu le 10 septembre 2024 entre la République tunisienne et la Banque africaine de développement pour la contribution au financement du programme d’appui à la compétitivité des entreprises et à l’autonomisation de la population par la création d’Emplois (CAP-EMPLOIS)",
+    "External links",
+    "Loi n° 2025-2 du 21 janvier 2025, portant approbation de la convention de prêt conclue le 25 juin 2024 entre la République tunisienne et l’Agence française de développement pour la contribution au financement de la 6ème tranche duى programme national d’assainissement des quartiers populaires-PNAQP6",
+    "External links",
+    "قانون عدد 1 لسنة 2025 مؤرخ في 9 جانفي 2025 يتعلق بتنقيح المرسوم عدد 20 لسنة 2022 المؤرخ في 9 أفريل 2022 المتعلق بمؤسسة فداء للإحاطة بضحايا الاعتداءات الإرهابية من العسكريين وأعوان قوات الأمن الداخلي والديوانة وبأولي الحق من شهداء الثورة وجرحاها وإتمامه",
+    "External link",
+    "Loi n° 2024-53 du 30 décembre 2024, portant approbation de l’accord de financement conclu le 12 juillet 2024 entre la République tunisienne et le Fonds international de développement agricole pour la contribution au financement du projet de développement inclusif de la petite agriculture de montagne dans le nord-ouest de la Tunisie (DINAMO)",
+    "External links",
+    "Loi n° 2024-52 du 30 décembre 2024, portant approbation de l’avenant au contrat de crédit conclu, entre la Banque centrale de Tunisie, au nom et pour le compte de la République tunisienne et la Banque africaine d’import-export pour le financement du budget de l’Etat",
+    "External links",
+    "Loi n° 2024-51 du 23 décembre 2024, portant approbation du contrat de financement conclu le 13 juin 2024 entre la République tunisienne et la Banque européenne d’investissement pour la contribution au financement du projet de dédoublement de la route nationale n°13 reliant les gouvernorats de Kasserine et Sfax en traversant les gouvernorats de Sidi Bouzid et Kairouan",
+    "External links",
+    "Loi n° 2024-50 du 23 décembre 2024, portant approbation de l’accord de prêt conclu le 13 juin 2024 entre la République tunisienne et la Banque africaine de développement en sa qualité d’organe d’exécution du Fonds stratégique du climat pour la contribution au financement du projet de promotion de l’agroforesterie et de restauration des paysages forestiers dégradés",
+    "External links",
+    "Loi organique n° 2024-49 du 20 décembre 2024 portant approbation de l’adhésion de la République tunisienne à la Convention de Vienne relative à la responsabilité civile en matière de dommages nucléaires",
+    "External links",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تسوية وضعية الآبار الفلاحية العميقة غير المرخصة - الفصل 81 الذي جاء فيه أنه تتم تسوية وضعية الآبار الفلاحية العميقة غير المرخصة وتبسيط الإجراءات الإدارية الجاري بها العمل وفق معلوم معين",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تسوية وضعية العربات السيارة والدراجات النارية الموردة في إطار نظام الإعفاء الكلي الممنوح بعنوان العودة النهائية للتونسيين المقيمين بالخارج الفصل 80 الذي جاء فيه أنه يمكن لمالكي العربات السيارة والدراجات النارية المنتفعة، منذ سنتين على الأقل، بنظام الإعفاء الكلي الممنوح بعنوان العودة النهائية للتونسيين المقيمين بالخارج وتسوية الوضعية الديوانية لسياراتهم أو دراجاتهم النارية المسجلة بالسلسلة العادية \"ن ت\" وذلك بدفع نسبة 30% من مبلغ المعاليم والأداءات المستوجبة عليها كما يمكن لمصالح الديوانة الترخيص في إلغاء التصاريح الديوانية المتعلقة بتسوية العربات السيارة والدراجات النارية المسجلة بالمنظومة الإعلامية \"سند\" قبل صدور هذا القانون وتتم التسوية المشار إليها بالفقرة 1 من هذا الفصل بعد تقديم مطلب لدى مصالح الإدارة العامة للديوانة في أجل لا يتجاوز 31 أكتوبر 2025 على أن يتم خلاص المبالغ المستوجبة قبل تاريخ 31 ديسمبر 2025",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تسوية وضعية الشاحنات والمعدات والتجهيزات الموردة أو المقتناة محليا من قبل التونسيين المقيمين بالخارج في إطار إنجاز مشاريع أو المساهمة فيها - الفصل 79 الذي جاء فيه أنه يمكن تسوية وضعية التجهيزات والمعدات الدارجة والشاحنات الموردة أو المقتناة محليا في إطار إنجاز مشاريع أو المساهمة فيها من قبل التونسييين المقيمين بالخارج والتي تم في شأنها إيداع تصاريح التوقف عن النشاط أو تغيير النشاط المصرح به أو إضافة نشاط آخر لدى المصالح الجبائية المختصة قبل تاريخ 31 ديسمبر 2024 ولا يمكن أن يقل المبلغ المدفوع في كل الحالات عن ثلاث آلاف (3.000) دينار عن كل عربة ولا يمكن المطالبة باسترجاع المبالغ المدفوعة بعنوان العربات التي تمت تسوية وضعيتها قبل غرة جانفي 2025",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التخلي عن الخطايا والعقوبات المتعلقة بالانتخابات التشريعية والمحلية والجهوية والمجلس الوطني للجهات والأقاليم - الفصل 78 الذي تم فيه التخلي عن مبلغ الخطايا والعقوبات المالية الصادرة عن محكمة المحاسبات والمتعلقة بالانتخابات التشريعية لسنتي 2022 و2023 وانتخابات المجالس المحلية والجهوية والمجلس الوطني للجهات والأقاليم لسنة 2024 والمتخلدة بذمة المترشحين في هذه الانتخابات الذين لم يتحصلو على تمويل عمومي ولا يمكن أن يؤدي تطبيق إجراءات التخلي المنصوص عليها بهذا الفصل إلى إرجاع مبالغ لفائدة المدين أو مراجعة الإدراج المحاسبي للمبالغ المسندة",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تسوية الوضعية الجبائية لجمعيات العمل التنموي بالمدارس الإبتدائية - الفصل 77 الذي تم فيه التخلي آليا عن الديون الجباءية المتخلدة بذمة جمعيات العمل التنموي بالمدارس العمومية الإبتدائية بعنوان الحد الأدنى للاستخلاص المثقلة بحسابات قباض المالية قبل غرة جانقي 2025 ولا يمكن أن يؤدي تطبيق إجراءات التخلي المنصوص عليها بهذا الفصل إلى إرجاع مبالغ لفائدة المدين أو مراجعة الإدراج المحاسبي للمبالغ المسندة",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تخفيف العبء على المطالبين على المطالبين بالأداء بعنوان المعلوم على العقارات المبنية والمعلوم على الأراضي غير المبنية - الفصل 76 الذي جاء فيه انه يتم التخلي كليا لفائدة المطالبين بالاداء عن المبالغ المستوجبة بعنوان المعلوم على العقارات المبنية والمساهمة لفائدة الصندون الوطني لتحسين السكن والمعلوم على الأراضي غير المبنية لسنة 2021 وما قبلها وكذلك خطايا التأخير ومصاريف التتبع المتعلقة بسنوات 2024 وما قبلها لكن بشروط",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: الإعفاء أو التخفيض في الخطايا الديوانية الناتجة عن مخالفات أو جنح ديوانية موضوع محاضر ديوانية أو أحكام قضائية - الفصل 75 الذي جاء فيه أنه يمنح إعفاء أو تخفيض في الخطايا الديوانية الناتجة عن مخالفات أو جنح ديوانية موضوع محاضر ديوانية أو تلك المحكوم بها في قضايا ديوانية قبل غرة ديسمبر 2024 وتدفع خطية قدرها 20% من قيمة البضاعة المحجوزة صوريا ويمكن للأشخاص المنتفعين بتسوية صلحية جارية الانتفاع بهذا التخفيض كما لا يمكن أن يؤدي الإعفاء أو التخفيض المنصوص عليه بهذا الفصل إلى إرجاع مبالغ لفائدة المدين أو مراجعة الإدراج المحاسبي للمبالغ المسندة ويضبط قرار من الوزير المكلف بالمالية روزنامة الدفع المنصوص عليها بالعدد 2 أعلاه",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: إجراءات للمصالحة مع المطالبين بالأداء إجراءات لتيسير تسوية وضعية المطالبين بالأداء بخصوص الديون الجبائية والإعفاء من الخطايا والعقوبات المالية - الفصل 74 الذي ورد فيه تسوية الديون الجبائية حيث يتم التخلي عن خطايا المراقبة وخطايا التأخير من الاستخلاص ومصاريف التتبع المتعلقة بالديون الجبائية المثقلة الراجعة للدولةشريطة تسديد المبالغ المستوجبة دفعة واحدة أو باكتتاب رزنامة دفع وتسديد كامل القسط الأول منها في أجل أقصاه 30 جوان 2025 ويتم التخلي عن 50% من المبلغ المتبقي من الخطايا المتعلقة بالمخالفات الجبائية الإدارية وتحدد المدة القصوى لروزنامة الدفع بخمس سنوات ويتم تعليق إجراءات التتبع بالنسبة لكل فصل يلتزم المدين بتسديد الأقساط المستوجبة بعنوانها في آجالها ويسقط حق الانتفاع بأحكام التخلي بإنقضاء 120 يوما من أجل تسديد آخر قسط محدد بالروزنامة المبرمة وبصرف النظر عن هذه الأخيرة لا يمكن أن يؤدي تطبيق إجراءات التخلي إلى إرجاع مبالغ لفائدة المدين أو مراجعة الإدراج المحاسبي للمبالغ المسددة باستثناء الحالات التي صدر في شأنها حكم بات",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تفادي سقوط حق الطعن في القضايا الديوانية والصرفية - الفصل 73 الذي عوض عبارة \"من تاريخ صدور الحكم\" الواردة بالفقرتين الأولى والثانية من الفصل 354 مكرر من مجلة الديوانة بعبارة \"من تاريخ إعلام كتابة المحكمة الإدارة بالقرار",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: مراجعة العقوبات الديوانية المتعلقة بزجر التهريب - الفصل 72 الذي عوض عبارة \"ستة عشرة يوما وشهر\" الواردة بالفصل 386 من مجلة الديوانة بعبارة \" ستة أشهر وسنتين\" وعوض عبارة \"ثلاثة أشهر وسنة الواردة بالفصل 387 من مجلة الديوانة بعبارة \"سنتين وثلاث سنوات",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: مزيد الإمتثال للواجبات المتعلقة بنظام الفوترة الإلكتلرونية - الفصل 71 الذي أضاف إلى أحكام الفصل 94 من مجلة الحقوق والإجراءات الجبائية فقرة تنص أنه يعاقب بخطية تتراوح بين 100 دينار و500 دينار عن كل فاتورة كل شخص تولى إصدار فواتير ورقية بعنوان عمليات خاضعة وجوبا لنظام الفوترة الإلكترونية كما عوض هذا الفصل عبارة \"أحكام الفقرة 2\" الواردة بالفقرة الأولى من الفصل 95 من مجلة الحقوق والإجراءات الجبائية بعبارة \"البيانات الوجوبية المنصوص عليها بأحكام الفقرة 2 والفقرة الثانية ثالثا\" وأضاف أيضا بعد عبارة \"بالفقرة 2 الواردة بالعدد 3 من الفقرة الثالثة من الفصل 18 من مجلة الأداء على القيمة المضافة عبارة \"أو بالفقرة الثانية ثالثا\" وتطبق أحكام الفقرتين 1 و3 من هذا الفصل ابتداء من غرة جويلية 2025",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: دعم الإطلاع المخول لمصالح الجباية - الفصل 70 الذي أضاف بعد الفقرة الخامسة من الفصل 16 من مجلة الحقوق والإجراءات الجبائية أنه يتعين على المؤسسات الصحية والاستشفائية الخاصة مد مصالح الجباية المختصة في أجل أقصاه الخمسة عشر يوما الأولى من كل سداسية مدنية بقائمة إسمية في مسدي الخدمات الصحية والطبية وشبه الطبية المتدخلين لديها كما يتعين على مؤسسات التأمين المرخص لها في تعاطي صنف التأمين على المرض والتعونيات المحدثة وفق التشريع الجاري به العمل وكل المؤسسات المتدخلة في ملفات التصرف والتعويض بعنوان التأمين على المرض لحساب مؤسسات التأمين أو التعاونيات مد مصالح الجباية المختصة في أجل أقصاه الخمسة عشر يوما الأولى من كل سداسية مدنية بقائمة إسمية في مسدي الخدمات الصحية والطبية وشبه الطبية المدرجة أسماؤهم في الوثائق المستوجبة للتعويض من قبلها",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التصدي للسوق الموازية لبعض منتجات التبغ - الفصل 69 الذي جاء فيه أنه لا يتم إحتساب رقم معاملات المؤسسات المصدرة كليا المتأتي من بيع مواد الاختصاص لفائدة الوكالة الوطنية للتبغ والوقيد ومصنع التبغ بالقيروان ضمن النسبة من رقم المعاملات السنوي الجملي للتصدير المخول لهذه المؤسسات ترويجه بالسوق المحلية وذلك إلى غاية 31 ديسمبر 2026",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التصدي للتهرب الجبائي لعمليات البيع عبر الأنترنت وعبر وسائل الث السمعي والبصري - الفصل 68 الذي أضاف بعد الفقرة الفرعية \"ز\" الواردة بالفقرة الأولى من الفصل 52 من مجلة الضريبة على دخل الأشخاص الطبيعيين والضريبة على الشركات فقرة فرعية \"ح\" تنص على 3 % من المبالغ باعتبار الأداء على القيمة المضافة التي يدفعها مسديو خدمات التوصيل إلى الأشخاص الذين يتولون بيع سلعهم ومنتجاتهم عبر الأنترنت وعبر وسائل البث السمعي والبصري والمستخلصة لدى الحرفاء وذلك في صورة عدم استظهار المنتفعين بهذه المبالغ ببطاقة التعريف الجبائي وتطبق أحكام هذا الفصل على المبالغ المدفوعة ابتداء من غرة جانفي 2025",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: إجراءات لإدماج الإقتصاد الموازي ومقاومة التهرب الجبائي ودعم إدماج المبادر الذاتي في القطاع المنظم - الفصل 67 الذي أحدث خط تمويل بمبلغ 10 مليون دينار على موارد الصندوق الوطني للتشغيل لفائدة الباعثين المنخرطين في إطار نظام المبادر الذاتي يخصص لإسناد قروض بشروط تفاضلية لا تتجاوز 15 ألف دينار للقرض الواحد لتمويل أنشطة في كافة المجالات الإقتصادية خلال الفترة الممتدة من غرة جانفي إلى 31 ديسمبر 2025 ويتم تسديدها على مدة أقصاها سبع سنوات منها سنتين إمهال ونقح أحكام الفقرة الأولى من الفصل 2 من المرسموم من رئيس الحكومة عدد 33 لسنة 2020 وألغى عبارة \"ابتداء من غرة جانفي من السنة الموالية لسنة الترسيم في سجل المبادر الذاتي \" ونقح أيضا أحكام الفقرة الأخيرة من الفصل 10 من المرسوم من رئيس الحكومة عدد 33 لسنة 2020 إذ أنه في حالة الشطب النهائي يتم إلحاق المعني بالأمر بأحد الأنظمة الجبائية الجاري بها العمل وذلك ابتداء من غرة جانفي للسنة الموالية من سنة الشطب",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تشجيع الباعثين الشبان على إحداث المشاريع في مجال الإقتصاد الأخضر والأزرق والدائري - الفصل 66 الذي أضاف إلى الفقرة الأخيرة من الفصل 35 من القانون عدد 122 لسنة 1992 المتعلق بقانون المالية لسنة 1993 مطة تنص على أن الإستثمارات في مجال الإقتصاد الأخضر والأزرق والدائري وتوسيع المشاريع في مجال الإقتصاد الأخضر والأزرق والدائري ويخصص اعتماد قدره 20 مليون دينار على موارد \"صندوق مقاومة التلوث\" لفائدة هذا الخط ويعهد التصرف فيه إلى البنوك بمقتضى اتفاقيات تبرم في الغرض مع الوزارة المكلفة بالمالية والوزارة المكلفة بالبيئة تضبط شروط وإجراءات التصرف في خط التمويل المذكور",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التخلي عن غرامات التأخير المستوجبة على الصفقات العمومية - الفصل 65 الذي ورد فيه أنه بقطع النظر عن الأحكام المخالفة السابقة يتم التخلي الآلي عن غرامات التأخير المستوجبة على الصفقات العمومية المبرمة في ميدان البناء والأشغال العمومية والصفقات العمومية المتعلقة بالتوزد بمواد وخدمات وتجهيزات التي يتم التصريح في شأنها بالتسليم الوقتي بين 1 جانفي 2022 و31 ديسمبر 2025 ويتواصل اعتماد قاعدة أو قواعد المراجعة بالنسبة للصفقات المذكورة أعلاه المبرمة على أساس أثمان قابلة للمراجعة دون اعتبار ىثار بلوغ أسقف خطايا التأخير المنصوص عليها بالعقود",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: مراجعة الأداء على القيمة المضافة الموظف على عمليات بيع العقارات المعدة للسكن المنجزة من قبل الباعثين العقاريين - الفصل 64 إذ ألغى المطة الرابعة من العدد 3 من الفصل 7 من مجلة الآداء على القيمة المضافة وأضاف إلى الفقرة 1 من الجدول \"ب\" جديد الملحق بمجلة الأداء على القيمة المضافة عدد 31 والتي تنص على أن العقارات المبنية المعدة قصرا للسكن والمنجزة من قبل الباعثين العقاريين كما تم تعريفهم بالتشريع الجاري به العمل وتوابعها بما في ذلك المستودعات الجماعية التابعة لهذه العقارات والتي لا تتجاوز ثمنها 400.000 دينار دون اعتبار الأداء لفائدة الأشخاص الطبيعيين أو لفائدة الباعثين العقاريين العموميين مع مراعاة الإعفاء المنصوص عليه بالعدد 53 من الفقرة 1 من الجدول \"أ\" جديد الملحق بمجلة الأداء على القيمة المضافة",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: الإحاطة بالإذاعات الجهوية - الفصل 63 الذي ورد فيه أن تولي الدولة الإحاطة والعناية اللازمة للإذاعات الجهوية الخاصة قصد مساندتها لتسوية وضعيتها المالية وجدولة الديون المتخلدة بذمتها لدى الديوان الوطني للإرسال الإذاعي والتلفزي",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تخفيف كلفة إقتناءات الديوان الوطني للتطهير - الفصل 62 الذي جاء فيه أنه ينتفع الديوان الوطني للتطهير بالإعفاء من المعاليم الديوانية بعنوان عمليات توريد التجهيزات والمعدات التي ليس لها مثيل مصنوع محليا الضرورية لنشاطه ويخضع هذا الامتياز بعد أخذ الرأي الفني لمصالح الوزارة المكلفة بالصناعة",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: إعفاء المعدات والتجهيزات التب زال الانتفاع بها والمحالة مجانا إلى الشركة التونسية لصناعة الحديد \"الفولاذ\" من المعاليم والأداءات المستوجبة عند التوريد - الفصل 61 الذي جاء فيه أنه تنتفع التجهيزات والمعدات القديمة التي زال الانتفاع بها والمتحصل في شأنها على امتياز جبائي عند التوريد أو المكتتب في شأنها سند إعفاء بكفالة بالإعفاء من المعاليم والأداءات المستوجبة عند تحطيمها وإحالة الفضلات الحديدية الناجمة عن عملية التحطيم لفائدة الشركة التونسية لصناعة الحديد \"الفولاذ\" ويخضع هذا الإجراء لترخيص من مصالح الديوانة المعنية طبقا للتشريع والتراتيب الجاري بها العمل",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تيسير إجراءات ايداع التصريح في الوجود للشركات - الفصل 60 الذي أضاف إلى الفصل 56 من مجلة الضريبة على دخل الأشخاص الطبيعيين والضريبة على الشركات فقرة تتضمن أنه بصرف النظر عن الأحكام المخالفة بهذا الفصل يمكن للشركات إيداع التصريح في الوجود لدى الهياكل العمومية المشرفة على التكوين القانوني للمؤسسات وتسلم بطاقة التعريف الجبائي عبر الوسائل الإلكترونية الموثوق بها ويتم للغرض تبادل المعلومات مع مصالح الجباية عن طريق التبادل الإلكتروني للوثائق ويضبط ميدان تطبيق هذا الإجراء والطرق العملية له وآجال تطبيقه بمقتضى قرار من الوزير المكلف بالمالية",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التخفيض في نسبة الأداء على القيمة المضافة الموظفة على بعض المنتجات الفلاحية الموجهة للتحويل - الفصل 59 الذي أضاف إلى الفقرة 1 من الجدول \"ب\" جديد الملحق بمجلة الأداء غلى القيمة المضافة عدد 21 مكرر زيتون مصبر مؤقتا غير معد للاستهلاك على حالته وغير معد لإستخراج الزيت المدرج بالعدد 07112010 من تعريفة المعاليم الديوانية",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: وضع بغض المنتجات المصنعة محليا ومثيلاتها الموردة على قدم المساواة في مادة المعلوم للمحافظة على البيئة ومراجعة المعاليم - الفصل 58 الذي رفع إلى حدود 30% نسبة المعاليم الديواتية المستوجبة بعنوان توريد الألواح المركبة من الألمنيوم غير المخطوط والألواح المركبة من خلائط الألمنيوم كما أضاف إلى الجدول المنصوص عليه بالفقرة 1 من القصل 58 من القانون عدد 101 لسنة 2002 المؤرخ في 17 ديسمبر 2002 والمتعلق بقانون المالية لسنة 2003 أرقام تعريفة أخرى",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: القسم الفرعي الخامس منصات التمويل التشاركي - الفصل 78 الذي جاء فيه أنه مع مراعاة الضريبة الدنيا المنصوص عليها بالفصلين 12 و12 مكرر من القانون عدد 114 لسنة 1989 المؤرخ في 30 ديسمبر 1989 المتعلق بإصدار مجلة الضريبة على دخل الأشخاص الطبيعيين والضريبة على الشركات تطرح كليا وفي حدود الدخل أو الربح الخاضع لضريبة المداخيل أو الأرباح المعاد استثمارها عن طريق منصات التمويل التشاركي ويتم الطرح بصرف النظر عن الضريبة الدنيا المنصوص عليها أعلاه في صورة الإكتتاب في رأس مال المؤسسات التي تمنح حق الانتفاع بالامتيازات الجبائية المخصصة لعمليات الإحالة بعنوان إعادة الاستثمار كما عوض الفصل عبارة \"بأحكام الفصلين 73 و74 من هذه المجلة بعبارة \"بأحكام الفصول 73 و74 و 78 من هذه المجلة\" وأضاف عبارات أخرى",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التشجيع على تمويل المؤسسات عن طريق التمويل التشاركي - الفصل 57 الذي أضاف إلى القسم الثاني من الباب الرابع من مجلة الضريبة على دخل الأشخاص الطبيعيين والضريبة على الشركات قسم فرعي خامس عنوانه منصات التمويل التشاركي يتضمن الفصل 78",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: مواصلة دعم الشركات الأهلية لدفع نسق إحداثها ودعم التنمية والتشغيل - الفصل 56 الذي جاء فيه أنه يخصص اعتماد إضافي بمبلغ 20 مليون دينار على موارد الصندوق الوطني للتشغيل لفائدة خط تمويل الشركات الأهلية المحدثة و يخصص كذلك مبلغ 10 مليون دينار على موارد الصندوق الوطني للتشغيل لفائدة الصندوق الوطني للضمان المحدث بمقتضى الفصل 73 من القانون عدد 100 لسنة 1981 المؤرخ في 31 ديسمبر 1981 المتعلق بقانون المالية لسنة 1982 ويضاف إلى مجلة الأداء على القيمة المضافة فصل 13 سابعا وأضاف أيضا إلى الفصل 6 من القانون عدد 62 لسنة 1988 المتعلق بمراجعة نظام معلوم على الاستهلاك عبارة \"13 سابعا\" بعد عبارة 13 ثالثا كما أضاف عدة فقرات أخرى",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: التشجيع على تمويل عمليات الإحالة وإعادة الهيكلة المالية للمؤسسات - الفصل 55 الذي جاء فيه أنه يمدد أجل 31 ديسمبر 2024 المتعلق بتحسين مناخ الاستثمار كما تم تنقيحه وإتمامه بالنصوص اللاحقة وذلك إلى غاية 31 ديسمبر 2026",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024ى والمتعلق بقانون المالية لسنة 2025: تسوية وضعية المؤسسات الصغرى والمتوسطة تجاه بنك تمويل المؤسسات الصغرى والمتوسطة - الفصل 53 الذي تم فيه إعفاء المؤسسات الصغرى والمتوسطة والمتخلد بذمتها ديون تجاه بنك تمويل المؤسسات الصغرى والمتوسطة من الدفع الآلي أو الجزئي لفوائض التأخير وجدولة أصل الدين والفوائض على فترة أقصاها 10 سنوات وبنسبة الفائدة الأصلية وذلك حالة بحالة وطبقا لسياسة اسنخلاص يضبطها مجلس إدارة البنك ويتولى تنفيذها وينم تقديم مطالب الانتفاع بهذا الإجراء في أجل أقصاه 31 ديسمبر 2025",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: إحداث آلية لضمان التمويلات المسندة لفائدة المؤسسات الصغرى والمتوسطة - الفصل 52 الذي أحدث آلية لضمان التمويلات المسندة خلال الفترة الممتدة من غرة جانفي 2025 إلى موفى ديسمبر 2026 لفائدة المؤسسات الصغرى والمتوسطة في إطار برامج إعادة الهيكلة المادية ويخصص مبلغ 20 مليون دينار لفائدة آلية الضمان المنصوص عليها بالفقرة الأولى من هذا الفصل على الموارد المتوفرة بآلية ضمان قروض التصرف والاستغلال المحدثة بمقتضى الفصل 11 من مرسوم رئيس الحكومة عدد 6 لسنة 2020 المؤرخ في 16 أفريل 2020 المتعلق بسن إجراءات جبائية ومالية للتخفيف من حدة تداعيات انتشار فيروس كورونا \"كوفيد-19\" ويعهد التصرف فيها إلى الشركة التونسية للضمان بمقتضى اتفاقية تبرم للغرض مع الوزارة المكلفة بالمالية تضبط شروط وكيفية التصرف في آلية الضمان المذكورة",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: تشجيع إحداث المؤسسات الناشئة - الفصل 51 الذي أحدث خط تمويل بمبلغ 3 مليون دينار على موارد الصندوق الوطني للتشغيل لإسناد قروض مساهمة دون فائدة لفائدة باعثي المؤسسات الناشئة مع إعطاء الأولوية لفائدة المتحصلين على شهادة الدكتواه العاطلين عن العمل وذلك خلال الفترة الممتدة من غرة جانفي إلى 31 ديسمبر 2025 تخصص حصرا لتدعيم الأموال الذاتية لهذه المؤسسات ويعهد التصرف فيه إلى بنك تمويل المؤسسات الصغرى والمتوسطة بمقتضى اتفاقية تبرم للغرض مع الوزارة المكلفة بالمالية والوزارة المكلفة بالتشغيل تضبط شروط وإجراءات التصرف فيه",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: إجراءات لدعم تمويل المؤسسات وتشجيع الإستثمار وتسيير نفاذ المؤسسات الصغرى والمتوسطة والمؤسسات الناشئة إلى مصادر التمويل - الفصل 50 الذي أحدث خط تمويل بمبلغ 7 مليون دينار على موارد الصندوق الوطني للتشغيل يخصص لإسناد قروض متوسطة وطويلة المدى لفائدة المؤسسات الصغرى والمتوسطة كما أحدث خط تمويل بمبلغ 10 مليون دينار على موارد الصندوق الوطني للتشغيل لفائدة المؤسسات الصغرى والمتوسطة بما في ذلك المؤسسات الناشئة والمؤسسات الناشطة في قطاع الفلاحة والصيد البحري لتمويل حاجيات التصرف والاستغلال بشروط ميسرة وذلك خلال الفترة الممتدة من غرة جانفي إلى 31 ديسمبر 2025 ويعهد التصرف في كل خط تمويل إلى بنك تمويل المؤسسات الصغرى والمتوسطة بمقتضى اتفاقية تبرم للغرض مع الوزارة المكلفة بالمالية والوزارة المكلفة بالتشغيل وتضبط شروط وإجراءات التصرف فيه",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: مراجعة تصنيف المخالفات المرورية ومبالغ الخطايا المتعلقة بها - الفصل 49 الذي ألغى أحكام الفقرتين الثانية والثالثة من الفصل 83 من مجلة الطرفات وعوضها بأنه تنقسم المخالفات إلى ثلاثة أصناف ويعاقب كل مخالف بخطية حسب صنفها وتضبط قائمة المخالفات بأمر",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: - الفصل 48 الذي جاء فيه أنه مع مراعاة أحكام الفصل 65 من القانون عدد 13 لسنة 2023 المؤرخ في 11 ديسمبر 2023 المتعلق بقانون المالية لسنة 2024 تلغى جميع الأحكام المخالفة للفصول من 43 إلى 47 من هذا القانون",
+    "External link",
+    "قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 والمتعلق بقانون المالية لسنة 2025: - الفصل 47 الذي نص أنه يتعين عن كل تأخير في التصريح بالمبالغ المستوجبة أو تحويلها تطبيق خطية تأخير بنسبة 1 % عن كل شهر تأخير أو جزء منه مع حد أدنى ب 1.000 دينار دون أن يتجاوز مجموع الخطية أصل المبالغ المستوجبة ولا يسقط بمرور الزمن حق مراقبة واستخلاص المبالغ المستوجبة على معنى أحكام الفصلين 43 و 45 من هذا القانون ويعاقب بخطية مالية تتراوح بين 1.000 دينار و 10.000 دينار كل مؤسسة لم تقم بإيداع التصريح المستوجب في الأجل المحدد",
+    "External link",
+    "9,936"
+  ],
+  "linkElements": [
+    {
+      "text": "Scientific and Technical Information Portal . tn",
+      "href": "https://www.pist.tn/?ln=en"
+    },
+    {
+      "text": "Search",
+      "href": "https://www.pist.tn/?ln=en"
+    },
+    {
+      "text": "Submit",
+      "href": "https://www.pist.tn/submit?ln=en"
+    },
+    {
+      "text": "My PIST",
+      "href": "https://www.pist.tn/youraccount/display?ln=en"
+    },
+    {
+      "text": "Your alerts",
+      "href": "https://www.pist.tn/youralerts/list?ln=en"
+    },
+    {
+      "text": "Your baskets",
+      "href": "https://www.pist.tn/yourbaskets/display?ln=en"
+    },
+    {
+      "text": "Your searches",
+      "href": "https://www.pist.tn/youralerts/display?ln=en"
+    },
+    {
+      "text": "Help",
+      "href": "https://www.pist.tn/help/?ln=en"
+    },
+    {
+      "text": "guest, login",
+      "href": "https://www.pist.tn/youraccount/login?ln=en&referer=https%3A//www.pist.tn/search%3Fp%3D%26cc%3DLoi%26f%3D%26sf%3D%26so%3Dd%26of%3Dhb%26rg%3D50%26as%3D0%26ln%3Den%26p1%3D%26p2%3D%26p3%3D%26f1%3D%26f2%3D%26f3%3D%26m1%3D%26m2%3D%26m3%3D%26op1%3D%26op2%3D%26sc%3D0%26d1y%3D0%26d1m%3D0%26d1d%3D0%26d2y%3D0%26d2m%3D0%26d2d%3D0%26dt%3D%26jrec%3D1"
+    },
+    {
+      "text": "Home",
+      "href": "https://www.pist.tn/?ln=en"
+    },
+    {
+      "text": "JORT",
+      "href": "https://www.pist.tn/collection/JORT?ln=en"
+    },
+    {
+      "text": "Law",
+      "href": "https://www.pist.tn/collection/Loi?ln=en"
+    },
+    {
+      "text": "Search Tips",
+      "href": "https://www.pist.tn/help/search-tips?ln=en"
+    },
+    {
+      "text": "Advanced Search",
+      "href": "https://www.pist.tn/search?cc=Loi&ln=en&as=1&rg=50&jrec=1"
+    },
+    {
+      "text": "Law",
+      "href": "https://www.pist.tn/collection/Loi?ln=en"
+    },
+    {
+      "text": "Jort N° 096/2025 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2025/2025A/Ja0962025.pdf"
+    },
+    {
+      "text": "Jort N° 096/2025 - Version Française",
+      "href": "https://www.pist.tn/jort/2025/2025F/Jo0962025.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/198266?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A198266&rm=wrd"
+    },
+    {
+      "text": "Jort N° 095/2025 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2025/2025A/Ja0952025.pdf"
+    },
+    {
+      "text": "Jort N° 095/2025 - Version Française",
+      "href": "https://www.pist.tn/jort/2025/2025F/Jo0952025.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/198263?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A198263&rm=wrd"
+    },
+    {
+      "text": "Jort N° 086/2025 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2025/2025A/Ja0862025.pdf"
+    },
+    {
+      "text": "Jort N° 086/2025 - Version Française",
+      "href": "https://www.pist.tn/jort/2025/2025F/Jo0862025.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/197870?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A197870&rm=wrd"
+    },
+    {
+      "text": "Jort N° 062/2025 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2025/2025A/Ja0622025.pdf"
+    },
+    {
+      "text": "Jort N° 062/2025 - Version Française",
+      "href": "https://www.pist.tn/jort/2025/2025F/Jo0622025.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/197462?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A197462&rm=wrd"
+    },
+    {
+      "text": "Jort N° 061/2025 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2025/2025A/Ja0612025.pdf"
+    },
+    {
+      "text": "Jort N° 061/2025 - Version Française",
+      "href": "https://www.pist.tn/jort/2025/2025F/Jo0612025.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/197450?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A197450&rm=wrd"
+    },
+    {
+      "text": "Jort N° 054/2025 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2025/2025A/Ja0542025.pdf"
+    },
+    {
+      "text": "Jort N° 054/2025 - Version Française",
+      "href": "https://www.pist.tn/jort/2025/2025F/Jo0542025.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/197305?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A197305&rm=wrd"
+    },
+    {
+      "text": "Jort N° 044/2025 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2025/2025A/Ja0442025.pdf"
+    },
+    {
+      "text": "Jort N° 044/2025 - Version Française",
+      "href": "https://www.pist.tn/jort/2025/2025F/Jo0442025.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/196594?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A196594&rm=wrd"
+    },
+    {
+      "text": "Jort N° 015/2025 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2025/2025A/Ja0152025.pdf"
+    },
+    {
+      "text": "Jort N° 015/2025 - Version Française",
+      "href": "https://www.pist.tn/jort/2025/2025F/Jo0152025.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/195613?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A195613&rm=wrd"
+    },
+    {
+      "text": "Jort N° 008/2025 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2025/2025A/Ja0082025.pdf"
+    },
+    {
+      "text": "Jort N° 008/2025 - Version Française",
+      "href": "https://www.pist.tn/jort/2025/2025F/Jo0082025.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/195333?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A195333&rm=wrd"
+    },
+    {
+      "text": "Jort N° 004/2025 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2025/2025A/Ja0042025.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/195120?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A195120&rm=wrd"
+    },
+    {
+      "text": "Jort N° 158/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1582024.pdf"
+    },
+    {
+      "text": "Jort N° 158/2024 - Version Française",
+      "href": "https://www.pist.tn/jort/2024/2024F/Jo1582024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/195003?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A195003&rm=wrd"
+    },
+    {
+      "text": "Jort N° 157/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1572024.pdf"
+    },
+    {
+      "text": "Jort N° 157/2024 - Version Française",
+      "href": "https://www.pist.tn/jort/2024/2024F/Jo1572024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/195002?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A195002&rm=wrd"
+    },
+    {
+      "text": "Jort N° 155/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1552024.pdf"
+    },
+    {
+      "text": "Jort N° 155/2024 - Version Française",
+      "href": "https://www.pist.tn/jort/2024/2024F/Jo1552024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/194541?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A194541&rm=wrd"
+    },
+    {
+      "text": "Jort N° 155/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1552024.pdf"
+    },
+    {
+      "text": "Jort N° 155/2024 - Version Française",
+      "href": "https://www.pist.tn/jort/2024/2024F/Jo1552024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/194540?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A194540&rm=wrd"
+    },
+    {
+      "text": "Jort N° 154/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1542024.pdf"
+    },
+    {
+      "text": "Jort N° 154/2024 - Version Française",
+      "href": "https://www.pist.tn/jort/2024/2024F/Jo1542024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/194514?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A194514&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189677?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189677&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189676?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189676&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189674?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189674&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189673?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189673&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189672?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189672&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189666?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189666&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189659?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189659&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189658?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189658&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189654?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189654&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189641?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189641&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189637?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189637&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189632?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189632&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189629?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189629&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189619?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189619&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189615?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189615&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189613?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189613&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189612?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189612&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189611?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189611&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189610?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189610&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189609?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189609&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189600?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189600&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189597?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189597&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189596?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189596&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189595?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189595&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189593?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189593&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189592?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189592&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189580?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189580&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189579?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189579&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189573?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189573&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189567?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189567&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189559?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189559&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189558?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189558&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189557?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189557&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189556?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189556&rm=wrd"
+    },
+    {
+      "text": "Jort N° 149/2024 - Version Arabe",
+      "href": "https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf"
+    },
+    {
+      "text": "Detailed record",
+      "href": "https://www.pist.tn/record/189555?ln=en"
+    },
+    {
+      "text": "Similar records",
+      "href": "https://www.pist.tn/search?ln=en&p=recid%3A189555&rm=wrd"
+    },
+    {
+      "text": "email alert",
+      "href": "https://www.pist.tn/youralerts/input?ln=en&idq=15283393"
+    },
+    {
+      "text": "RSS feed",
+      "href": "https://www.pist.tn/rss?cc=Loi&ln=en&rg=50"
+    },
+    {
+      "text": "assistance-pist@cnudst.tn",
+      "href": "mailto:assistance-pist@cnudst.tn"
+    },
+    {
+      "text": "Search",
+      "href": "https://www.pist.tn/?ln=en"
+    },
+    {
+      "text": "Submit",
+      "href": "https://www.pist.tn/submit?ln=en"
+    },
+    {
+      "text": "My PIST",
+      "href": "https://www.pist.tn/youraccount/display?ln=en"
+    },
+    {
+      "text": "Help",
+      "href": "https://www.pist.tn/help/?ln=en"
+    },
+    {
+      "text": "Partners",
+      "href": "https://www.pist.tn/help/Partners?ln=en"
+    },
+    {
+      "text": "FAQ",
+      "href": "https://www.pist.tn/help/FAQ?ln=en"
+    },
+    {
+      "text": "Policies",
+      "href": "https://www.pist.tn/help/policies?ln=en"
+    },
+    {
+      "text": "About",
+      "href": "https://www.pist.tn/help/about?ln=en"
+    },
+    {
+      "text": "العربية",
+      "href": "https://www.pist.tn/search?d2y=0&jrec=1&cc=Loi&of=hb&d1y=0&d1d=0&ln=ar&as=0&rg=50&so=d&sc=0&d1m=0&d2m=0&d2d=0"
+    },
+    {
+      "text": "Français",
+      "href": "https://www.pist.tn/search?d2y=0&jrec=1&cc=Loi&of=hb&d1y=0&d1d=0&ln=fr&as=0&rg=50&so=d&sc=0&d1m=0&d2m=0&d2d=0"
+    },
+    {
+      "text": "CNUDST",
+      "href": ""
+    }
+  ],
+  "headingElements": [
+    {
+      "tag": "h1",
+      "text": "Law"
+    }
+  ]
+}
